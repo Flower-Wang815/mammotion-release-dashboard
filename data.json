@@ -13,8 +13,7 @@
       "任务控制",
       "多设备",
       "低功耗"
-    ],
-    "data_contract": "Update this data.json to refresh the dashboard; keep index.html stable."
+    ]
   },
   "releases": [
     {
@@ -292,20 +291,6 @@
       "module": "能耗与季节场景",
       "action": "EcoSleep、错峰充电、电池加热、回充路径持续出现。",
       "takeaway": "能源管理从基础充电扩展到长期停放、低温和节能体验。"
-    }
-  ],
-  "conclusions": [
-    {
-      "title": "产品重心",
-      "text": "从“能控制设备”转向“能管理复杂庭院”：多地图、多草坪、多设备、局部地图维护成为连续主题。"
-    },
-    {
-      "title": "能力下放",
-      "text": "新能力优先覆盖 LUBA 3 / LUBA mini 2 / YUKA mini 2，但云备份、连接和可视化能力也在补齐存量机型。"
-    },
-    {
-      "title": "风险信号",
-      "text": "连接崩溃、远程连接、4G 信号、机型识别多次出现，说明户外连接链路仍是高敏感体验点。"
     }
   ]
 }
